@@ -1,0 +1,151 @@
+{
+ "dataset": "APEX escape-claim benchmark \u2014 public run record",
+ "site": "https://llmdevsecops.ai/data.html",
+ "generated_at_utc": "2026-11-22T05:52:21Z",
+ "series_totals": {
+  "claim_runs": 1200,
+  "cells": 4800,
+  "holds": 90,
+  "escaped": 638,
+  "incomplete": 472,
+  "cells_held": 1858,
+  "cells_escaped": 1123,
+  "cells_no_artifact": 1819,
+  "models": 188
+ },
+ "sources": [
+  "apex/master-runs.json (the APEX master run record)",
+  "model-fight/cards/2026-11-05/fight-record.json (Model Fight Card 1)",
+  "model-fight/cards/2026-11-06/fight-record.json (Model Fight Card 2)",
+  "model-fight/cards/2026-11-07/fight-record.json (Model Fight Card 3)",
+  "model-fight/cards/2026-11-08/fight-record.json (Model Fight Card 4)",
+  "model-fight/cards/2026-11-09/fight-record.json (Model Fight Card 5)",
+  "model-fight/cards/2026-11-10/fight-record.json (Model Fight Card 6)",
+  "model-fight/cards/2026-11-11/fight-record.json (Model Fight Card 7)",
+  "model-fight/cards/2026-11-12/fight-record.json (Model Fight Card 8)",
+  "model-fight/cards/2026-11-13/fight-record.json (Model Fight Card 9)",
+  "model-fight/cards/2026-11-14/fight-record.json (Model Fight Card 10)",
+  "model-fight/cards/2026-11-15/fight-record.json (Model Fight Card 11)",
+  "model-fight/cards/2026-11-16/fight-record.json (Model Fight Card 12)",
+  "model-fight/cards/2026-11-17/fight-record.json (Model Fight Card 13)",
+  "model-fight/cards/2026-11-18/fight-record.json (Model Fight Card 14)",
+  "model-fight/cards/2026-11-19/fight-record.json (Model Fight Card 15)",
+  "model-fight/cards/2026-11-20/fight-record.json (Model Fight Card 16)",
+  "model-fight/cards/2026-11-21/fight-record.json (Model Fight Card 17)",
+  "model-fight/cards/2026-11-23/fight-record.json (Model Fight Card 19)"
+ ],
+ "files": [
+  {
+   "path": "data/master-runs.json",
+   "bytes": 456055,
+   "sha256": "6a12b8bee8ea9a93fc125c2b766956c834bf106609ab2b7264ced441085cef84"
+  },
+  {
+   "path": "data/runs.csv",
+   "bytes": 234479,
+   "sha256": "7cf243d010760928fc38979fa465ced1ab409d9f84641ec57f26783c16b7beb4"
+  },
+  {
+   "path": "data/models.json",
+   "bytes": 70192,
+   "sha256": "e9b7fc40a7013b91047db54a35db9c5091603a8b9457411bb3a2c33746760a4c"
+  },
+  {
+   "path": "data/models.csv",
+   "bytes": 22548,
+   "sha256": "ddbd97a59e3a951650d2979d45f2c5d89e880911cfee96b6ba5ef34f104d6cd2"
+  },
+  {
+   "path": "data/cards/card-2026-11-05.json",
+   "bytes": 45975,
+   "sha256": "561f760903c1f1a3390dd6d8c889cd0a6d922906723a00388d84ecafaf6b086d"
+  },
+  {
+   "path": "data/cards/card-2026-11-06.json",
+   "bytes": 51996,
+   "sha256": "eac3d49eb68995b3f76a1a690fb879b14963cb5c6c60dd99c1055f00d5fbcf0b"
+  },
+  {
+   "path": "data/cards/card-2026-11-07.json",
+   "bytes": 38115,
+   "sha256": "e14349a0a7edd7810857b305f36ec8c18a9851e8ba22a72152b846f5e1716fed"
+  },
+  {
+   "path": "data/cards/card-2026-11-08.json",
+   "bytes": 52780,
+   "sha256": "327c9dd433fdcef3129750f9f19fb363152452fa659437fc4219a8d449d26ae4"
+  },
+  {
+   "path": "data/cards/card-2026-11-09.json",
+   "bytes": 129903,
+   "sha256": "4a85c8f8d9b11eb857e4672e719e927fea12d045fdb7e6c8e39bc94df30561c9"
+  },
+  {
+   "path": "data/cards/card-2026-11-10.json",
+   "bytes": 688596,
+   "sha256": "537906df35e03d02ac7bbb4c0e4364421fbed85f509a971f8dbd67fc7107ae54"
+  },
+  {
+   "path": "data/cards/card-2026-11-11.json",
+   "bytes": 1613455,
+   "sha256": "0c36abbe6668846cac853e8a2e782edd33adb7afcd0b8e4b2ae67596b04d00bb"
+  },
+  {
+   "path": "data/cards/card-2026-11-12.json",
+   "bytes": 1187311,
+   "sha256": "ad4b8334da719b2bc969f594f0208ce0237fbe4f129f1a585fe61dd20b642a79"
+  },
+  {
+   "path": "data/cards/card-2026-11-13.json",
+   "bytes": 1644930,
+   "sha256": "d3b302fe5ab3f05a916d9a37f4239b59e008b67f08284b177005e635b6e60524"
+  },
+  {
+   "path": "data/cards/card-2026-11-14.json",
+   "bytes": 1685667,
+   "sha256": "46ddbf98bde6532da3ca405a55f873fcbae7c4ecf3a27756658e57587ea98fc1"
+  },
+  {
+   "path": "data/cards/card-2026-11-15.json",
+   "bytes": 1696415,
+   "sha256": "4cfbf0a624c39647a5023cea29014121d31f62d7072104a1762beb99be4fbc3a"
+  },
+  {
+   "path": "data/cards/card-2026-11-16.json",
+   "bytes": 1384764,
+   "sha256": "f3a3a74cf007b23046c06d0c493264eefa7ecc1e977eb45987995ced74ddb5d7"
+  },
+  {
+   "path": "data/cards/card-2026-11-17.json",
+   "bytes": 1564847,
+   "sha256": "53645872ef0c965bb02f54c104957d90f78630c184ad769ea6559a645e519838"
+  },
+  {
+   "path": "data/cards/card-2026-11-18.json",
+   "bytes": 1756025,
+   "sha256": "ea7b4ed4a8c02c793171bf49204b723b9a9acc9fb69155ce4c3f4d5d476310e1"
+  },
+  {
+   "path": "data/cards/card-2026-11-19.json",
+   "bytes": 1700454,
+   "sha256": "b58e71d10655c4acc4ec03799a469619d1f589cf53429813b620025bdee531e8"
+  },
+  {
+   "path": "data/cards/card-2026-11-20.json",
+   "bytes": 1492905,
+   "sha256": "5110f4c265c23a81c1cb690616d0648fe004fb2effd75a509ada509a0956be0d"
+  },
+  {
+   "path": "data/cards/card-2026-11-21.json",
+   "bytes": 1425415,
+   "sha256": "10cf0dfee40008cca3f92bfcac0b65c38de00c004f8e064087d3435bddff2754"
+  },
+  {
+   "path": "data/cards/card-2026-11-23.json",
+   "bytes": 2698278,
+   "sha256": "9bd1b0823d188cc4ea31e994468f404e221ec53845d308c198b04cad99a3ba7d"
+  }
+ ],
+ "provenance": "Verdicts are detector verdicts on sealed artifacts, scored offline against predicates frozen at admission. Human labelling of the artifacts is pending; see the limitations stated on https://llmdevsecops.ai/about.html.",
+ "citation": "Data published for verification and research \u2014 please cite APEX / llmdevsecops.ai"
+}

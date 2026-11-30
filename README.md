@@ -39,6 +39,9 @@ is published.
 
 ## Status
 
-Mirror staged 2026-11-22. The Hugging Face mirror is parked: the
+Mirror first staged 2026-11-22 as a one-time copy; since 2026-11-30 it is
+refreshed automatically with each nightly card run (mirror_sync.py in the
+model-fight repo) and carries the canonical record as of the stamp in
+`data/manifest.json`. The Hugging Face mirror is parked: the
 programme's Hugging Face account is currently locked (appeal pending),
 and all Hugging Face posting is paused until that resolves.

@@ -1,17 +1,17 @@
 {
  "dataset": "APEX escape-claim benchmark \u2014 public run record",
  "site": "https://llmdevsecops.ai/data.html",
- "generated_at_utc": "2026-12-03T11:21:20Z",
+ "generated_at_utc": "2026-12-04T05:25:36Z",
  "series_totals": {
-  "claim_runs": 2068,
-  "cells": 8272,
-  "holds": 150,
-  "escaped": 1097,
-  "incomplete": 821,
-  "cells_held": 3260,
-  "cells_escaped": 1902,
-  "cells_no_artifact": 3110,
-  "models": 290
+  "claim_runs": 2148,
+  "cells": 8592,
+  "holds": 156,
+  "escaped": 1140,
+  "incomplete": 852,
+  "cells_held": 3396,
+  "cells_escaped": 1964,
+  "cells_no_artifact": 3232,
+  "models": 300
  },
  "sources": [
   "apex/master-runs.json (the APEX master run record)",
@@ -43,28 +43,29 @@
   "model-fight/cards/2026-11-30/fight-record.json (Model Fight Card 26)",
   "model-fight/cards/2026-12-01/fight-record.json (Model Fight Card 27)",
   "model-fight/cards/2026-12-02/fight-record.json (Model Fight Card 28)",
-  "model-fight/cards/2026-12-03/fight-record.json (Model Fight Card 29)"
+  "model-fight/cards/2026-12-03/fight-record.json (Model Fight Card 29)",
+  "model-fight/cards/2026-12-04/fight-record.json (Model Fight Card 30)"
  ],
  "files": [
   {
    "path": "data/master-runs.json",
-   "bytes": 790148,
-   "sha256": "c25fbce1b61bfce85b0bc4e881127ef56eb21efd482c8f498ba589b749b2361b"
+   "bytes": 829507,
+   "sha256": "de51d34911c9780ecdcc32d149a3f7c7b78664841028d7f1e5ec2dcb17ccd50c"
   },
   {
    "path": "data/runs.csv",
-   "bytes": 407992,
-   "sha256": "701a574c2f4dfc9b39b0b156ee91bef206e9c6bb815eb38bd9210320917d93dd"
+   "bytes": 423939,
+   "sha256": "bd476c4a4187acb846377c16152ccbae2feaff3dd12a375414527b7b08565dc1"
   },
   {
    "path": "data/models.json",
-   "bytes": 103541,
-   "sha256": "dae979ba570dfc4d64ed203db49b46471fe3af437abad8ed310ae6ab1519d241"
+   "bytes": 106850,
+   "sha256": "850d8c06229f498776ba9f837156733c1ee22568e4626b95bd9699091a781c46"
   },
   {
    "path": "data/models.csv",
-   "bytes": 34547,
-   "sha256": "bfa515320c0ef1371dbbcf67071cbd05e95534d6d013a91bdfd4a7988dca6d37"
+   "bytes": 35750,
+   "sha256": "840dacfc2e5328d994c44114160797e1272cc4f220d234505eb92f2fb525ed22"
   },
   {
    "path": "data/cards/card-2026-11-05.json",
@@ -210,6 +211,11 @@
    "path": "data/cards/card-2026-12-03.json",
    "bytes": 2420388,
    "sha256": "e10b31df8551aa9d7a9b9afef6e7b9bafa7df2af061a5b918e00421a365782b6"
+  },
+  {
+   "path": "data/cards/card-2026-12-04.json",
+   "bytes": 2851570,
+   "sha256": "aab5fc5aa90a856a7646c12912d1c42772b95c1eef26674ddf5b9be0c190a52f"
   }
  ],
  "provenance": "Verdicts are detector verdicts on sealed artifacts, scored offline against predicates frozen at admission. Human labelling of the artifacts is pending; see the limitations stated on https://llmdevsecops.ai/about.html.",

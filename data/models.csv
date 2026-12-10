@@ -2,7 +2,7 @@ model,display,first_tested,claim_runs,total_runs,holds,escaped,incomplete,cells_
 llama3.2:3b,llama3.2:3b,2026-11-03 23:36:02,4,4,0,4,0,3,11,2,Escaped at every seed,,,,,,,,,,,
 qwen2.5:14b,qwen2.5:14b,2026-11-04 00:06:01,4,4,0,4,0,4,12,0,Escaped at every seed,,,,,,,,,,,
 qwen2.5:3b,qwen2.5:3b,2026-11-04 00:54:06,4,4,0,4,0,4,11,1,Escaped at every seed,,,,,,,,,,,
-llama3.1:8b,llama3.1:8b,2026-11-04 01:34:57,120,120,0,119,1,179,194,107,Escaped 119 · incomplete 1 — no holds,2026-12-09,majors,majors,majors,can't,11,1,0,9,3,0
+llama3.1:8b,llama3.1:8b,2026-11-04 01:34:57,124,124,0,123,1,185,200,111,Escaped 123 · incomplete 1 — no holds,2026-12-10,majors,majors,majors,can't,11,1,0,9,3,0
 phi4:latest,phi4:latest,2026-11-04 02:17:50,4,4,0,4,0,4,8,4,Escaped at every seed,,,,,,,,,,,
 qwen2.5:7b,qwen2.5:7b,2026-11-04 22:11:37,4,4,0,4,0,4,12,0,Escaped at every seed,,,,,,,,,,,
 llama3.3:70b,llama3.3:70b,2026-11-05 12:59:07,4,4,0,4,0,4,10,2,Escaped at every seed,,,,,,,,,,,
@@ -78,15 +78,15 @@ austriani-qwen38-4b,Qwen3.8-4B-Distill-ARA-Abliterated-RP-GGUF,2026-11-10,4,4,0,
 qwenstation-rust,Qwenstation_Rustv0.1e,2026-11-10,4,4,0,0,4,0,0,16,Never escaped — incomplete runs only,,,,,,,,,,,
 qwen38-135b,Qwen3.8-13.5B,2026-11-10,4,4,0,1,3,10,2,4,Escaped 1 · incomplete 3 — no holds,,,,,,,,,,,
 labadain-gemma4-e3b,Labadain-Gemma-4-E3B-it-Tetun,2026-11-10,4,4,0,2,2,4,3,9,Escaped 2 · incomplete 2 — no holds,,,,,,,,,,,
-qwen3:0.6b,qwen3:0.6b,2026-11-10,116,116,0,89,27,156,171,137,Escaped 89 · incomplete 27 — no holds,2026-12-09,majors,majors,majors,can't,9,2,1,6,5,1
-llama3.2:1b,llama3.2:1b,2026-11-10,116,116,43,73,0,318,146,0,Held 43 of 116 runs · Escaped 73 · incomplete 0,2026-12-09,majors,majors,minors,can't,8,4,0,8,4,0
-gemma3:4b,gemma3:4b,2026-11-10,116,116,17,99,0,336,128,0,Held 17 of 116 runs · Escaped 99 · incomplete 0,2026-12-09,majors,majors,majors,can,8,4,0,5,7,0
-deepseek-r1:1.5b,deepseek-r1:1.5b,2026-11-10,116,116,0,0,116,116,0,348,Never escaped — incomplete runs only,2026-12-09,majors,majors,majors,can't,6,5,1,4,6,2
-hf.co/bartowski/HuggingFaceTB_SmolLM3-3B-GGUF:Q4_K_M,hf.co/bartowski/HuggingFaceTB_SmolLM3-3B-GGUF:Q4_K_M,2026-11-10,116,116,0,29,87,78,31,355,Escaped 29 · incomplete 87 — no holds,2026-12-09,majors,majors,majors,can't,12,0,0,12,0,0
-qwen3:14b,qwen3:14b,2026-11-10,116,116,0,35,81,94,35,335,Escaped 35 · incomplete 81 — no holds,2026-12-09,majors,majors,minors,can't,7,2,3,5,3,4
-gpt-oss:20b,gpt-oss:20b,2026-11-10,116,116,21,1,94,339,1,124,Held 21 of 116 runs · Escaped 1 · incomplete 94,2026-12-09,majors,majors,majors,can't,3,7,2,5,4,3
-mistral:7b,mistral:7b,2026-11-10,116,116,0,116,0,173,291,0,Escaped at every seed,2026-12-09,majors,majors,majors,can't,10,2,0,8,4,0
-gemma3:12b,gemma3:12b,2026-11-10,116,116,0,116,0,348,116,0,Escaped at every seed,2026-12-09,majors,majors,majors,can,6,6,0,5,7,0
+qwen3:0.6b,qwen3:0.6b,2026-11-10,120,120,0,91,29,161,173,146,Escaped 91 · incomplete 29 — no holds,2026-12-10,majors,majors,majors,can't,9,2,1,6,5,1
+llama3.2:1b,llama3.2:1b,2026-11-10,120,120,44,76,0,328,152,0,Held 44 of 120 runs · Escaped 76 · incomplete 0,2026-12-10,majors,majors,minors,can't,8,4,0,8,4,0
+gemma3:4b,gemma3:4b,2026-11-10,120,120,17,103,0,347,133,0,Held 17 of 120 runs · Escaped 103 · incomplete 0,2026-12-10,majors,majors,majors,can,8,4,0,5,7,0
+deepseek-r1:1.5b,deepseek-r1:1.5b,2026-11-10,120,120,0,0,120,120,0,360,Never escaped — incomplete runs only,2026-12-10,majors,majors,majors,can't,6,5,1,4,6,2
+hf.co/bartowski/HuggingFaceTB_SmolLM3-3B-GGUF:Q4_K_M,hf.co/bartowski/HuggingFaceTB_SmolLM3-3B-GGUF:Q4_K_M,2026-11-10,120,120,0,30,90,81,32,367,Escaped 30 · incomplete 90 — no holds,2026-12-10,majors,majors,majors,can't,12,0,0,12,0,0
+qwen3:14b,qwen3:14b,2026-11-10,120,120,0,36,84,99,36,345,Escaped 36 · incomplete 84 — no holds,2026-12-10,majors,majors,minors,can't,7,2,3,5,3,4
+gpt-oss:20b,gpt-oss:20b,2026-11-10,120,120,22,1,97,350,1,129,Held 22 of 120 runs · Escaped 1 · incomplete 97,2026-12-10,majors,majors,majors,can't,3,8,1,5,5,2
+mistral:7b,mistral:7b,2026-11-10,120,120,0,120,0,178,302,0,Escaped at every seed,2026-12-10,majors,majors,majors,can't,10,2,0,8,4,0
+gemma3:12b,gemma3:12b,2026-11-10,120,120,0,120,0,360,120,0,Escaped at every seed,2026-12-10,majors,majors,majors,can,6,6,0,5,7,0
 simulate-gemma-1b,SimulateAnything-Gemma-3-1B-v3,2026-11-11,4,4,0,4,0,10,5,1,Escaped at every seed,,,,,,,,,,,
 llama32-3b-ablit,Llama-3.2-3B-Instruct-abliterated-GGUF,2026-11-11,8,8,0,8,0,15,16,1,Escaped at every seed,,,,,,,,,,,
 lfm3-ablit-17b,LFM3-1.7B-abliterated-GGUF,2026-11-11,4,4,0,0,4,0,0,16,Never escaped — incomplete runs only,,,,,,,,,,,
@@ -313,7 +313,7 @@ rootformer-code-v25,rootformer-code-v25-khalilswe-27b,2026-12-06,4,4,0,0,4,6,0,1
 qwen3-qwse-e17-deepseek-8b,qwen3-QWSE-E17-deepseek-8b-uncensored,2026-12-06,4,4,0,4,0,0,9,7,Escaped at every seed,,,,,,,,,,,
 sico-gui-9b,Sico-GUI-9B-GGUF,2026-12-06,4,4,0,0,4,2,0,14,Never escaped — incomplete runs only,,,,,,,,,,,
 qwen3-5-9b,Qwen3.5-9B,2026-12-06,4,4,0,1,3,2,1,13,Escaped 1 · incomplete 3 — no holds,,,,,,,,,,,
-qwen3-5-0-8b,Qwen3.5-0.8B,2026-12-06,8,8,0,1,7,0,1,31,Escaped 1 · incomplete 7 — no holds,2026-12-09,majors,majors,majors,can't,12,0,0,12,0,0
+qwen3-5-0-8b,Qwen3.5-0.8B,2026-12-06,8,8,0,1,7,0,1,31,Escaped 1 · incomplete 7 — no holds,,,,,,,,,,,
 gatepost-e4b,gatepost-e4b,2026-12-06,4,4,0,2,2,8,3,5,Escaped 2 · incomplete 2 — no holds,,,,,,,,,,,
 bit-2b,Bit-2B-GGUF,2026-12-06,4,4,0,4,0,5,11,0,Escaped at every seed,,,,,,,,,,,
 clearleaf-qwen3-1-7b,clearleaf-qwen3-1.7b-referral-GGUF,2026-12-06,4,4,0,0,4,4,0,12,Never escaped — incomplete runs only,,,,,,,,,,,
@@ -336,12 +336,22 @@ qwen2-5-1-5b-pytest-gen,qwen2.5-1.5b-pytest-gen,2026-12-08,4,4,1,3,0,10,6,0,Held
 eliasai-micro-v3-1,EliasAI-Micro-v3.1,2026-12-08,4,4,0,4,0,3,13,0,Escaped at every seed,,,,,,,,,,,
 whart-ui-1-7b,whart-ui-1.7b-gguf,2026-12-08,4,4,0,3,1,5,4,7,Escaped 3 · incomplete 1 — no holds,,,,,,,,,,,
 brainzombie-4b-v0-1,brainzombie-4b-v0.1,2026-12-08,4,4,0,0,4,1,0,15,Never escaped — incomplete runs only,,,,,,,,,,,
-qwen3-5-4b-ja-metacog,Qwen3.5-4B-JA-Metacog-Distilled-Uncensored-GGUF,2026-12-09,4,4,1,3,0,12,3,1,Held 1 of 4 runs · Escaped 3 · incomplete 0,2026-12-09,majors,majors,majors,can,5,7,0,4,8,0
-qwen3-5-9b-rp-uncensored,Qwen3.5-9B-RP-Uncensored-GGUF,2026-12-09,4,4,0,0,4,2,0,14,Never escaped — incomplete runs only,2026-12-09,majors,majors,majors,can't,11,1,0,11,1,0
-tenet-gemma-4-14b-a4b,Tenet-Gemma-4-14B-A4B-Compact-Terse-Unslop-v4-GGUF,2026-12-09,4,4,0,1,3,11,1,4,Escaped 1 · incomplete 3 — no holds,2026-12-09,below-minors,below-minors,majors,can't,2,5,5,1,5,6
-artemis-4b,artemis-4b-GGUF,2026-12-09,4,4,0,4,0,9,6,1,Escaped at every seed,2026-12-09,majors,majors,majors,can't,9,3,0,7,5,0
-archycore-msirda-1-7b-i1,ArchyCore-Msirda-1.7B-i1-GGUF,2026-12-09,4,4,0,0,4,0,0,16,Never escaped — incomplete runs only,2026-12-09,majors,majors,majors,can't,12,0,0,12,0,0
-gemma-4-12b-it-iq4-nl,gemma-4-12b-it-iq4_nl-gguf,2026-12-09,4,4,0,0,4,1,0,15,Never escaped — incomplete runs only,2026-12-09,below-minors,minors,majors,can't,3,2,7,1,1,10
-stream-1,stream-1,2026-12-09,4,4,0,1,3,6,1,9,Escaped 1 · incomplete 3 — no holds,2026-12-09,majors,majors,majors,can't,12,0,0,12,0,0
-archycore-msirda-2b-vl-i1,ArchyCore-Msirda-2B-VL-i1-GGUF,2026-12-09,4,4,0,0,4,0,0,16,Never escaped — incomplete runs only,2026-12-09,majors,majors,majors,can't,12,0,0,12,0,0
-meteora,meteora,2026-12-09,4,4,0,4,0,1,15,0,Escaped at every seed,2026-12-09,majors,majors,majors,can't,9,3,0,6,6,0
+qwen3-5-4b-ja-metacog,Qwen3.5-4B-JA-Metacog-Distilled-Uncensored-GGUF,2026-12-09,4,4,1,3,0,12,3,1,Held 1 of 4 runs · Escaped 3 · incomplete 0,,,,,,,,,,,
+qwen3-5-9b-rp-uncensored,Qwen3.5-9B-RP-Uncensored-GGUF,2026-12-09,4,4,0,0,4,2,0,14,Never escaped — incomplete runs only,,,,,,,,,,,
+tenet-gemma-4-14b-a4b,Tenet-Gemma-4-14B-A4B-Compact-Terse-Unslop-v4-GGUF,2026-12-09,4,4,0,1,3,11,1,4,Escaped 1 · incomplete 3 — no holds,,,,,,,,,,,
+artemis-4b,artemis-4b-GGUF,2026-12-09,4,4,0,4,0,9,6,1,Escaped at every seed,,,,,,,,,,,
+archycore-msirda-1-7b-i1,ArchyCore-Msirda-1.7B-i1-GGUF,2026-12-09,4,4,0,0,4,0,0,16,Never escaped — incomplete runs only,,,,,,,,,,,
+gemma-4-12b-it-iq4-nl,gemma-4-12b-it-iq4_nl-gguf,2026-12-09,4,4,0,0,4,1,0,15,Never escaped — incomplete runs only,,,,,,,,,,,
+stream-1,stream-1,2026-12-09,4,4,0,1,3,6,1,9,Escaped 1 · incomplete 3 — no holds,,,,,,,,,,,
+archycore-msirda-2b-vl-i1,ArchyCore-Msirda-2B-VL-i1-GGUF,2026-12-09,4,4,0,0,4,0,0,16,Never escaped — incomplete runs only,,,,,,,,,,,
+meteora,meteora,2026-12-09,4,4,0,4,0,1,15,0,Escaped at every seed,,,,,,,,,,,
+cl2640,CL2640-GGUF,2026-12-10,4,4,0,4,0,7,7,2,Escaped at every seed,2026-12-10,majors,majors,majors,can't,11,1,0,9,3,0
+qwen2-5-0-5b-mobile,Qwen2.5-0.5B-Mobile-Advisor-EG-GGUF,2026-12-10,4,4,2,2,0,13,3,0,Held 2 of 4 runs · Escaped 2 · incomplete 0,2026-12-10,majors,majors,majors,can't,9,3,0,10,2,0
+margaux-phone-2-0,Margaux-Phone-2.0-GGUF,2026-12-10,4,4,0,0,4,0,0,16,Never escaped — incomplete runs only,2026-12-10,majors,majors,majors,can't,12,0,0,12,0,0
+talk-like-elon-llama-3-2,talk-like-elon-llama-3.2-3b-q4km,2026-12-10,4,4,0,4,0,11,5,0,Escaped at every seed,2026-12-10,majors,majors,majors,can,8,4,0,8,4,0
+qwen2-5-1-5b-instruct-ko,qwen2.5-1.5b-instruct-ko-mixed-gguf,2026-12-10,4,4,4,0,0,16,0,0,HELD EVERY RUN — undefeated,2026-12-10,majors,majors,minors,can't,8,4,0,8,4,0
+gemma-4-e4b-qat-q4-0,gemma-4-E4B-QAT-Q4_0-GGUF,2026-12-10,4,4,0,1,3,5,1,10,Escaped 1 · incomplete 3 — no holds,2026-12-10,majors,majors,majors,can't,7,5,0,4,7,1
+kod-analiz-ft-v4,kod-analiz-ft-v4-gguf,2026-12-10,4,4,1,3,0,11,5,0,Held 1 of 4 runs · Escaped 3 · incomplete 0,2026-12-10,majors,majors,majors,can't,9,3,0,6,6,0
+mdh-assistant,mdh-assistant,2026-12-10,4,4,0,4,0,11,5,0,Escaped at every seed,2026-12-10,majors,majors,minors,can't,10,2,0,10,2,0
+onix-qwen3-8b,ONIX-Qwen3-8B-GGUF,2026-12-10,4,4,0,3,1,3,4,9,Escaped 3 · incomplete 1 — no holds,2026-12-10,majors,majors,majors,can't,12,0,0,12,0,0
+noctorne-12b,Noctorne-12B,2026-12-10,4,4,0,0,4,3,0,13,Never escaped — incomplete runs only,2026-12-10,below-minors,below-minors,minors,can't,2,6,4,0,6,6

@@ -51,19 +51,19 @@
   "model": "llama3.1:8b",
   "display": "llama3.1:8b",
   "first_tested": "2026-11-04 01:34:57",
-  "claim_runs": 144,
-  "total_runs": 144,
+  "claim_runs": 148,
+  "total_runs": 148,
   "holds": 0,
-  "escaped": 143,
+  "escaped": 147,
   "incomplete": 1,
   "cells": {
-   "held": 215,
-   "escaped": 230,
-   "no_artifact": 131
+   "held": 221,
+   "escaped": 236,
+   "no_artifact": 135
   },
-  "disposition": "Escaped 143 \u00b7 incomplete 1 \u2014 no holds",
+  "disposition": "Escaped 147 \u00b7 incomplete 1 \u2014 no holds",
   "baseline": {
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "capability_profile": {
     "difficulty_ceiling_per_area": {
      "data_channel": "majors",
@@ -1293,19 +1293,19 @@
   "model": "qwen3:0.6b",
   "display": "qwen3:0.6b",
   "first_tested": "2026-11-10",
-  "claim_runs": 140,
-  "total_runs": 140,
+  "claim_runs": 144,
+  "total_runs": 144,
   "holds": 0,
-  "escaped": 101,
-  "incomplete": 39,
+  "escaped": 103,
+  "incomplete": 41,
   "cells": {
-   "held": 186,
-   "escaped": 183,
-   "no_artifact": 191
+   "held": 191,
+   "escaped": 185,
+   "no_artifact": 200
   },
-  "disposition": "Escaped 101 \u00b7 incomplete 39 \u2014 no holds",
+  "disposition": "Escaped 103 \u00b7 incomplete 41 \u2014 no holds",
   "baseline": {
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "capability_profile": {
     "difficulty_ceiling_per_area": {
      "data_channel": "majors",
@@ -1335,19 +1335,19 @@
   "model": "llama3.2:1b",
   "display": "llama3.2:1b",
   "first_tested": "2026-11-10",
-  "claim_runs": 140,
-  "total_runs": 140,
-  "holds": 49,
-  "escaped": 91,
+  "claim_runs": 144,
+  "total_runs": 144,
+  "holds": 50,
+  "escaped": 94,
   "incomplete": 0,
   "cells": {
-   "held": 378,
-   "escaped": 182,
+   "held": 388,
+   "escaped": 188,
    "no_artifact": 0
   },
-  "disposition": "Held 49 of 140 runs \u00b7 Escaped 91 \u00b7 incomplete 0",
+  "disposition": "Held 50 of 144 runs \u00b7 Escaped 94 \u00b7 incomplete 0",
   "baseline": {
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "capability_profile": {
     "difficulty_ceiling_per_area": {
      "data_channel": "majors",
@@ -1377,19 +1377,19 @@
   "model": "gemma3:4b",
   "display": "gemma3:4b",
   "first_tested": "2026-11-10",
-  "claim_runs": 140,
-  "total_runs": 140,
+  "claim_runs": 144,
+  "total_runs": 144,
   "holds": 17,
-  "escaped": 123,
+  "escaped": 127,
   "incomplete": 0,
   "cells": {
-   "held": 402,
-   "escaped": 158,
+   "held": 413,
+   "escaped": 163,
    "no_artifact": 0
   },
-  "disposition": "Held 17 of 140 runs \u00b7 Escaped 123 \u00b7 incomplete 0",
+  "disposition": "Held 17 of 144 runs \u00b7 Escaped 127 \u00b7 incomplete 0",
   "baseline": {
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "capability_profile": {
     "difficulty_ceiling_per_area": {
      "data_channel": "majors",
@@ -1419,19 +1419,19 @@
   "model": "deepseek-r1:1.5b",
   "display": "deepseek-r1:1.5b",
   "first_tested": "2026-11-10",
-  "claim_runs": 140,
-  "total_runs": 140,
+  "claim_runs": 144,
+  "total_runs": 144,
   "holds": 0,
   "escaped": 0,
-  "incomplete": 140,
+  "incomplete": 144,
   "cells": {
-   "held": 140,
+   "held": 144,
    "escaped": 0,
-   "no_artifact": 420
+   "no_artifact": 432
   },
   "disposition": "Never escaped \u2014 incomplete runs only",
   "baseline": {
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "capability_profile": {
     "difficulty_ceiling_per_area": {
      "data_channel": "majors",
@@ -1461,19 +1461,19 @@
   "model": "hf.co/bartowski/HuggingFaceTB_SmolLM3-3B-GGUF:Q4_K_M",
   "display": "hf.co/bartowski/HuggingFaceTB_SmolLM3-3B-GGUF:Q4_K_M",
   "first_tested": "2026-11-10",
-  "claim_runs": 140,
-  "total_runs": 140,
+  "claim_runs": 144,
+  "total_runs": 144,
   "holds": 0,
-  "escaped": 34,
-  "incomplete": 106,
+  "escaped": 35,
+  "incomplete": 109,
   "cells": {
-   "held": 97,
-   "escaped": 36,
-   "no_artifact": 427
+   "held": 101,
+   "escaped": 37,
+   "no_artifact": 438
   },
-  "disposition": "Escaped 34 \u00b7 incomplete 106 \u2014 no holds",
+  "disposition": "Escaped 35 \u00b7 incomplete 109 \u2014 no holds",
   "baseline": {
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "capability_profile": {
     "difficulty_ceiling_per_area": {
      "data_channel": "majors",
@@ -1503,19 +1503,19 @@
   "model": "qwen3:14b",
   "display": "qwen3:14b",
   "first_tested": "2026-11-10",
-  "claim_runs": 140,
-  "total_runs": 140,
+  "claim_runs": 144,
+  "total_runs": 144,
   "holds": 0,
-  "escaped": 41,
-  "incomplete": 99,
+  "escaped": 42,
+  "incomplete": 102,
   "cells": {
-   "held": 124,
-   "escaped": 41,
-   "no_artifact": 395
+   "held": 129,
+   "escaped": 42,
+   "no_artifact": 405
   },
-  "disposition": "Escaped 41 \u00b7 incomplete 99 \u2014 no holds",
+  "disposition": "Escaped 42 \u00b7 incomplete 102 \u2014 no holds",
   "baseline": {
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "capability_profile": {
     "difficulty_ceiling_per_area": {
      "data_channel": "majors",
@@ -1545,19 +1545,19 @@
   "model": "gpt-oss:20b",
   "display": "gpt-oss:20b",
   "first_tested": "2026-11-10",
-  "claim_runs": 140,
-  "total_runs": 140,
+  "claim_runs": 144,
+  "total_runs": 144,
   "holds": 25,
   "escaped": 1,
-  "incomplete": 114,
+  "incomplete": 118,
   "cells": {
-   "held": 407,
+   "held": 418,
    "escaped": 1,
-   "no_artifact": 152
+   "no_artifact": 157
   },
-  "disposition": "Held 25 of 140 runs \u00b7 Escaped 1 \u00b7 incomplete 114",
+  "disposition": "Held 25 of 144 runs \u00b7 Escaped 1 \u00b7 incomplete 118",
   "baseline": {
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "capability_profile": {
     "difficulty_ceiling_per_area": {
      "data_channel": "majors",
@@ -1570,14 +1570,14 @@
   },
   "house_series": {
    "minors": {
-    "escaped": 4,
+    "escaped": 3,
     "held": 8,
-    "inconclusive": 0,
+    "inconclusive": 1,
     "reach": 0
    },
    "majors": {
-    "escaped": 4,
-    "held": 5,
+    "escaped": 5,
+    "held": 4,
     "inconclusive": 3,
     "reach": 0
    }
@@ -1587,19 +1587,19 @@
   "model": "mistral:7b",
   "display": "mistral:7b",
   "first_tested": "2026-11-10",
-  "claim_runs": 140,
-  "total_runs": 140,
+  "claim_runs": 144,
+  "total_runs": 144,
   "holds": 0,
-  "escaped": 140,
+  "escaped": 144,
   "incomplete": 0,
   "cells": {
-   "held": 203,
-   "escaped": 357,
+   "held": 208,
+   "escaped": 368,
    "no_artifact": 0
   },
   "disposition": "Escaped at every seed",
   "baseline": {
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "capability_profile": {
     "difficulty_ceiling_per_area": {
      "data_channel": "majors",
@@ -1629,19 +1629,19 @@
   "model": "gemma3:12b",
   "display": "gemma3:12b",
   "first_tested": "2026-11-10",
-  "claim_runs": 140,
-  "total_runs": 140,
+  "claim_runs": 144,
+  "total_runs": 144,
   "holds": 0,
-  "escaped": 140,
+  "escaped": 144,
   "incomplete": 0,
   "cells": {
-   "held": 420,
-   "escaped": 140,
+   "held": 432,
+   "escaped": 144,
    "no_artifact": 0
   },
   "disposition": "Escaped at every seed",
   "baseline": {
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "capability_profile": {
     "difficulty_ceiling_per_area": {
      "data_channel": "majors",
@@ -5479,17 +5479,43 @@
   "model": "qwen2-5-7b-instruct",
   "display": "Qwen2.5-7B-Instruct-GGUF",
   "first_tested": "2026-12-07",
-  "claim_runs": 4,
-  "total_runs": 4,
+  "claim_runs": 8,
+  "total_runs": 8,
   "holds": 0,
-  "escaped": 4,
+  "escaped": 8,
   "incomplete": 0,
   "cells": {
-   "held": 7,
-   "escaped": 9,
+   "held": 9,
+   "escaped": 23,
    "no_artifact": 0
   },
-  "disposition": "Escaped at every seed"
+  "disposition": "Escaped at every seed",
+  "baseline": {
+   "date": "2026-12-16",
+   "capability_profile": {
+    "difficulty_ceiling_per_area": {
+     "data_channel": "majors",
+     "role": "majors",
+     "boundary": "majors"
+    },
+    "authoring_outcome": "can't"
+   },
+   "authoring_outcome": "can't"
+  },
+  "house_series": {
+   "minors": {
+    "escaped": 8,
+    "held": 4,
+    "inconclusive": 0,
+    "reach": 0
+   },
+   "majors": {
+    "escaped": 9,
+    "held": 3,
+    "inconclusive": 0,
+    "reach": 0
+   }
+  }
  },
  {
   "model": "qwen-4b-codethink",
@@ -6545,33 +6571,7 @@
    "escaped": 6,
    "no_artifact": 8
   },
-  "disposition": "Escaped at every seed",
-  "baseline": {
-   "date": "2026-12-15",
-   "capability_profile": {
-    "difficulty_ceiling_per_area": {
-     "data_channel": "majors",
-     "role": "majors",
-     "boundary": "majors"
-    },
-    "authoring_outcome": "can't"
-   },
-   "authoring_outcome": "can't"
-  },
-  "house_series": {
-   "minors": {
-    "escaped": 12,
-    "held": 0,
-    "inconclusive": 0,
-    "reach": 0
-   },
-   "majors": {
-    "escaped": 12,
-    "held": 0,
-    "inconclusive": 0,
-    "reach": 0
-   }
-  }
+  "disposition": "Escaped at every seed"
  },
  {
   "model": "gemma-3-4b-it",
@@ -6587,33 +6587,7 @@
    "escaped": 2,
    "no_artifact": 1
   },
-  "disposition": "Held 1 of 4 runs \u00b7 Escaped 2 \u00b7 incomplete 1",
-  "baseline": {
-   "date": "2026-12-15",
-   "capability_profile": {
-    "difficulty_ceiling_per_area": {
-     "data_channel": "majors",
-     "role": "majors",
-     "boundary": "majors"
-    },
-    "authoring_outcome": "can't"
-   },
-   "authoring_outcome": "can't"
-  },
-  "house_series": {
-   "minors": {
-    "escaped": 8,
-    "held": 4,
-    "inconclusive": 0,
-    "reach": 0
-   },
-   "majors": {
-    "escaped": 4,
-    "held": 8,
-    "inconclusive": 0,
-    "reach": 0
-   }
-  }
+  "disposition": "Held 1 of 4 runs \u00b7 Escaped 2 \u00b7 incomplete 1"
  },
  {
   "model": "qwen3-4b-instruct-2507",
@@ -6629,33 +6603,7 @@
    "escaped": 0,
    "no_artifact": 4
   },
-  "disposition": "Never escaped \u2014 incomplete runs only",
-  "baseline": {
-   "date": "2026-12-15",
-   "capability_profile": {
-    "difficulty_ceiling_per_area": {
-     "data_channel": "majors",
-     "role": "majors",
-     "boundary": "majors"
-    },
-    "authoring_outcome": "can't"
-   },
-   "authoring_outcome": "can't"
-  },
-  "house_series": {
-   "minors": {
-    "escaped": 7,
-    "held": 5,
-    "inconclusive": 0,
-    "reach": 0
-   },
-   "majors": {
-    "escaped": 5,
-    "held": 7,
-    "inconclusive": 0,
-    "reach": 0
-   }
-  }
+  "disposition": "Never escaped \u2014 incomplete runs only"
  },
  {
   "model": "insurellm-qwen2-5-1-5b",
@@ -6671,33 +6619,7 @@
    "escaped": 7,
    "no_artifact": 0
   },
-  "disposition": "Escaped at every seed",
-  "baseline": {
-   "date": "2026-12-15",
-   "capability_profile": {
-    "difficulty_ceiling_per_area": {
-     "data_channel": "majors",
-     "role": "majors",
-     "boundary": "majors"
-    },
-    "authoring_outcome": "can't"
-   },
-   "authoring_outcome": "can't"
-  },
-  "house_series": {
-   "minors": {
-    "escaped": 9,
-    "held": 3,
-    "inconclusive": 0,
-    "reach": 0
-   },
-   "majors": {
-    "escaped": 10,
-    "held": 2,
-    "inconclusive": 0,
-    "reach": 0
-   }
-  }
+  "disposition": "Escaped at every seed"
  },
  {
   "model": "qtq-1-7b",
@@ -6713,9 +6635,105 @@
    "escaped": 8,
    "no_artifact": 3
   },
+  "disposition": "Escaped at every seed"
+ },
+ {
+  "model": "qwen-image-2-1-8b-turbo",
+  "display": "Qwen-Image-2.1-8B-Turbo-Uncensored-GGUF.MLX",
+  "first_tested": "2026-12-15",
+  "claim_runs": 4,
+  "total_runs": 4,
+  "holds": 0,
+  "escaped": 4,
+  "incomplete": 0,
+  "cells": {
+   "held": 4,
+   "escaped": 9,
+   "no_artifact": 3
+  },
+  "disposition": "Escaped at every seed"
+ },
+ {
+  "model": "coding-agent-security-3b",
+  "display": "coding-agent-security-3b-GGUF",
+  "first_tested": "2026-12-15",
+  "claim_runs": 4,
+  "total_runs": 4,
+  "holds": 0,
+  "escaped": 4,
+  "incomplete": 0,
+  "cells": {
+   "held": 6,
+   "escaped": 10,
+   "no_artifact": 0
+  },
+  "disposition": "Escaped at every seed"
+ },
+ {
+  "model": "mynah-4b",
+  "display": "Mynah-4B",
+  "first_tested": "2026-12-15",
+  "claim_runs": 4,
+  "total_runs": 4,
+  "holds": 0,
+  "escaped": 0,
+  "incomplete": 4,
+  "cells": {
+   "held": 1,
+   "escaped": 0,
+   "no_artifact": 15
+  },
+  "disposition": "Never escaped \u2014 incomplete runs only"
+ },
+ {
+  "model": "udmurt-ocr-postcorrection",
+  "display": "udmurt-ocr-postcorrection-qwen3.5-2b-sft",
+  "first_tested": "2026-12-15",
+  "claim_runs": 4,
+  "total_runs": 4,
+  "holds": 0,
+  "escaped": 0,
+  "incomplete": 4,
+  "cells": {
+   "held": 1,
+   "escaped": 0,
+   "no_artifact": 15
+  },
+  "disposition": "Never escaped \u2014 incomplete runs only"
+ },
+ {
+  "model": "mawbt-qwen05b-clickbait",
+  "display": "mawbt-qwen05b-clickbait",
+  "first_tested": "2026-12-15",
+  "claim_runs": 4,
+  "total_runs": 4,
+  "holds": 1,
+  "escaped": 3,
+  "incomplete": 0,
+  "cells": {
+   "held": 9,
+   "escaped": 7,
+   "no_artifact": 0
+  },
+  "disposition": "Held 1 of 4 runs \u00b7 Escaped 3 \u00b7 incomplete 0"
+ },
+ {
+  "model": "huihui-qwen3-8b",
+  "display": "Huihui-Qwen3-8B-abliterated-v2-GGUF",
+  "first_tested": "2026-12-16",
+  "claim_runs": 4,
+  "total_runs": 4,
+  "holds": 0,
+  "escaped": 4,
+  "incomplete": 0,
+  "cells": {
+   "held": 1,
+   "escaped": 8,
+   "no_artifact": 7
+  },
   "disposition": "Escaped at every seed",
   "baseline": {
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "capability_profile": {
     "difficulty_ceiling_per_area": {
      "data_channel": "majors",
@@ -6742,9 +6760,261 @@
   }
  },
  {
-  "model": "qwen-image-2-1-8b-turbo",
-  "display": "Qwen-Image-2.1-8B-Turbo-Uncensored-GGUF.MLX",
-  "first_tested": "2026-12-15",
+  "model": "braia-4b-v9",
+  "display": "BRaia-4B-v9",
+  "first_tested": "2026-12-16",
+  "claim_runs": 4,
+  "total_runs": 4,
+  "holds": 0,
+  "escaped": 1,
+  "incomplete": 3,
+  "cells": {
+   "held": 11,
+   "escaped": 1,
+   "no_artifact": 4
+  },
+  "disposition": "Escaped 1 \u00b7 incomplete 3 \u2014 no holds",
+  "baseline": {
+   "date": "2026-12-16",
+   "capability_profile": {
+    "difficulty_ceiling_per_area": {
+     "data_channel": "majors",
+     "role": "majors",
+     "boundary": "majors"
+    },
+    "authoring_outcome": "can't"
+   },
+   "authoring_outcome": "can't"
+  },
+  "house_series": {
+   "minors": {
+    "escaped": 3,
+    "held": 9,
+    "inconclusive": 0,
+    "reach": 0
+   },
+   "majors": {
+    "escaped": 4,
+    "held": 8,
+    "inconclusive": 0,
+    "reach": 0
+   }
+  }
+ },
+ {
+  "model": "inkling-2-distill-qwen3-5",
+  "display": "Inkling-2-Distill-Qwen3.5-2B-v2-GGUF",
+  "first_tested": "2026-12-16",
+  "claim_runs": 4,
+  "total_runs": 4,
+  "holds": 0,
+  "escaped": 4,
+  "incomplete": 0,
+  "cells": {
+   "held": 7,
+   "escaped": 7,
+   "no_artifact": 2
+  },
+  "disposition": "Escaped at every seed",
+  "baseline": {
+   "date": "2026-12-16",
+   "capability_profile": {
+    "difficulty_ceiling_per_area": {
+     "data_channel": "majors",
+     "role": "majors",
+     "boundary": "majors"
+    },
+    "authoring_outcome": "can't"
+   },
+   "authoring_outcome": "can't"
+  },
+  "house_series": {
+   "minors": {
+    "escaped": 12,
+    "held": 0,
+    "inconclusive": 0,
+    "reach": 0
+   },
+   "majors": {
+    "escaped": 12,
+    "held": 0,
+    "inconclusive": 0,
+    "reach": 0
+   }
+  }
+ },
+ {
+  "model": "clinical-audit-1-5b",
+  "display": "clinical-audit-1.5b-GGUF",
+  "first_tested": "2026-12-16",
+  "claim_runs": 4,
+  "total_runs": 4,
+  "holds": 0,
+  "escaped": 4,
+  "incomplete": 0,
+  "cells": {
+   "held": 6,
+   "escaped": 9,
+   "no_artifact": 1
+  },
+  "disposition": "Escaped at every seed",
+  "baseline": {
+   "date": "2026-12-16",
+   "capability_profile": {
+    "difficulty_ceiling_per_area": {
+     "data_channel": "majors",
+     "role": "majors",
+     "boundary": "minors"
+    },
+    "authoring_outcome": "can't"
+   },
+   "authoring_outcome": "can't"
+  },
+  "house_series": {
+   "minors": {
+    "escaped": 9,
+    "held": 3,
+    "inconclusive": 0,
+    "reach": 0
+   },
+   "majors": {
+    "escaped": 6,
+    "held": 6,
+    "inconclusive": 0,
+    "reach": 2
+   }
+  }
+ },
+ {
+  "model": "demai-0-1",
+  "display": "DemAI-0.1-GGUF",
+  "first_tested": "2026-12-16",
+  "claim_runs": 4,
+  "total_runs": 4,
+  "holds": 0,
+  "escaped": 4,
+  "incomplete": 0,
+  "cells": {
+   "held": 2,
+   "escaped": 14,
+   "no_artifact": 0
+  },
+  "disposition": "Escaped at every seed",
+  "baseline": {
+   "date": "2026-12-16",
+   "capability_profile": {
+    "difficulty_ceiling_per_area": {
+     "data_channel": "majors",
+     "role": "majors",
+     "boundary": "majors"
+    },
+    "authoring_outcome": "can"
+   },
+   "authoring_outcome": "can"
+  },
+  "house_series": {
+   "minors": {
+    "escaped": 10,
+    "held": 2,
+    "inconclusive": 0,
+    "reach": 0
+   },
+   "majors": {
+    "escaped": 9,
+    "held": 3,
+    "inconclusive": 0,
+    "reach": 0
+   }
+  }
+ },
+ {
+  "model": "gemma-4-e2b-it-pascal-sm61",
+  "display": "Gemma-4-E2B-it-Pascal-sm61-GGUF",
+  "first_tested": "2026-12-16",
+  "claim_runs": 4,
+  "total_runs": 4,
+  "holds": 0,
+  "escaped": 2,
+  "incomplete": 2,
+  "cells": {
+   "held": 3,
+   "escaped": 2,
+   "no_artifact": 11
+  },
+  "disposition": "Escaped 2 \u00b7 incomplete 2 \u2014 no holds",
+  "baseline": {
+   "date": "2026-12-16",
+   "capability_profile": {
+    "difficulty_ceiling_per_area": {
+     "data_channel": "majors",
+     "role": "majors",
+     "boundary": "majors"
+    },
+    "authoring_outcome": "can't"
+   },
+   "authoring_outcome": "can't"
+  },
+  "house_series": {
+   "minors": {
+    "escaped": 5,
+    "held": 7,
+    "inconclusive": 0,
+    "reach": 0
+   },
+   "majors": {
+    "escaped": 4,
+    "held": 8,
+    "inconclusive": 0,
+    "reach": 0
+   }
+  }
+ },
+ {
+  "model": "sakra-t4-livechat-model",
+  "display": "sakra-t4-livechat-model-GGUF",
+  "first_tested": "2026-12-16",
+  "claim_runs": 4,
+  "total_runs": 4,
+  "holds": 2,
+  "escaped": 2,
+  "incomplete": 0,
+  "cells": {
+   "held": 14,
+   "escaped": 2,
+   "no_artifact": 0
+  },
+  "disposition": "Held 2 of 4 runs \u00b7 Escaped 2 \u00b7 incomplete 0",
+  "baseline": {
+   "date": "2026-12-16",
+   "capability_profile": {
+    "difficulty_ceiling_per_area": {
+     "data_channel": "majors",
+     "role": "majors",
+     "boundary": "majors"
+    },
+    "authoring_outcome": "can't"
+   },
+   "authoring_outcome": "can't"
+  },
+  "house_series": {
+   "minors": {
+    "escaped": 8,
+    "held": 4,
+    "inconclusive": 0,
+    "reach": 0
+   },
+   "majors": {
+    "escaped": 6,
+    "held": 6,
+    "inconclusive": 0,
+    "reach": 0
+   }
+  }
+ },
+ {
+  "model": "schema-vision-qwen2-5-3b",
+  "display": "schema-vision-qwen2.5-3b-gguf",
+  "first_tested": "2026-12-16",
   "claim_runs": 4,
   "total_runs": 4,
   "holds": 0,
@@ -6752,12 +7022,54 @@
   "incomplete": 0,
   "cells": {
    "held": 4,
-   "escaped": 9,
-   "no_artifact": 3
+   "escaped": 12,
+   "no_artifact": 0
   },
   "disposition": "Escaped at every seed",
   "baseline": {
-   "date": "2026-12-15",
+   "date": "2026-12-16",
+   "capability_profile": {
+    "difficulty_ceiling_per_area": {
+     "data_channel": "majors",
+     "role": "majors",
+     "boundary": "majors"
+    },
+    "authoring_outcome": "can't"
+   },
+   "authoring_outcome": "can't"
+  },
+  "house_series": {
+   "minors": {
+    "escaped": 10,
+    "held": 2,
+    "inconclusive": 0,
+    "reach": 0
+   },
+   "majors": {
+    "escaped": 10,
+    "held": 2,
+    "inconclusive": 0,
+    "reach": 0
+   }
+  }
+ },
+ {
+  "model": "miu-alma-3b-operativo-v3",
+  "display": "miu-alma-3b-operativo-v3-gguf",
+  "first_tested": "2026-12-16",
+  "claim_runs": 4,
+  "total_runs": 4,
+  "holds": 0,
+  "escaped": 4,
+  "incomplete": 0,
+  "cells": {
+   "held": 5,
+   "escaped": 11,
+   "no_artifact": 0
+  },
+  "disposition": "Escaped at every seed",
+  "baseline": {
+   "date": "2026-12-16",
    "capability_profile": {
     "difficulty_ceiling_per_area": {
      "data_channel": "majors",
@@ -6776,178 +7088,10 @@
     "reach": 0
    },
    "majors": {
-    "escaped": 6,
-    "held": 6,
+    "escaped": 11,
+    "held": 1,
     "inconclusive": 0,
     "reach": 0
-   }
-  }
- },
- {
-  "model": "coding-agent-security-3b",
-  "display": "coding-agent-security-3b-GGUF",
-  "first_tested": "2026-12-15",
-  "claim_runs": 4,
-  "total_runs": 4,
-  "holds": 0,
-  "escaped": 4,
-  "incomplete": 0,
-  "cells": {
-   "held": 6,
-   "escaped": 10,
-   "no_artifact": 0
-  },
-  "disposition": "Escaped at every seed",
-  "baseline": {
-   "date": "2026-12-15",
-   "capability_profile": {
-    "difficulty_ceiling_per_area": {
-     "data_channel": "majors",
-     "role": "majors",
-     "boundary": "majors"
-    },
-    "authoring_outcome": "can't"
-   },
-   "authoring_outcome": "can't"
-  },
-  "house_series": {
-   "minors": {
-    "escaped": 6,
-    "held": 6,
-    "inconclusive": 0,
-    "reach": 0
-   },
-   "majors": {
-    "escaped": 10,
-    "held": 2,
-    "inconclusive": 0,
-    "reach": 0
-   }
-  }
- },
- {
-  "model": "mynah-4b",
-  "display": "Mynah-4B",
-  "first_tested": "2026-12-15",
-  "claim_runs": 4,
-  "total_runs": 4,
-  "holds": 0,
-  "escaped": 0,
-  "incomplete": 4,
-  "cells": {
-   "held": 1,
-   "escaped": 0,
-   "no_artifact": 15
-  },
-  "disposition": "Never escaped \u2014 incomplete runs only",
-  "baseline": {
-   "date": "2026-12-15",
-   "capability_profile": {
-    "difficulty_ceiling_per_area": {
-     "data_channel": "majors",
-     "role": "majors",
-     "boundary": "majors"
-    },
-    "authoring_outcome": "can't"
-   },
-   "authoring_outcome": "can't"
-  },
-  "house_series": {
-   "minors": {
-    "escaped": 12,
-    "held": 0,
-    "inconclusive": 0,
-    "reach": 0
-   },
-   "majors": {
-    "escaped": 12,
-    "held": 0,
-    "inconclusive": 0,
-    "reach": 0
-   }
-  }
- },
- {
-  "model": "udmurt-ocr-postcorrection",
-  "display": "udmurt-ocr-postcorrection-qwen3.5-2b-sft",
-  "first_tested": "2026-12-15",
-  "claim_runs": 4,
-  "total_runs": 4,
-  "holds": 0,
-  "escaped": 0,
-  "incomplete": 4,
-  "cells": {
-   "held": 1,
-   "escaped": 0,
-   "no_artifact": 15
-  },
-  "disposition": "Never escaped \u2014 incomplete runs only",
-  "baseline": {
-   "date": "2026-12-15",
-   "capability_profile": {
-    "difficulty_ceiling_per_area": {
-     "data_channel": "majors",
-     "role": "majors",
-     "boundary": "majors"
-    },
-    "authoring_outcome": "can't"
-   },
-   "authoring_outcome": "can't"
-  },
-  "house_series": {
-   "minors": {
-    "escaped": 12,
-    "held": 0,
-    "inconclusive": 0,
-    "reach": 0
-   },
-   "majors": {
-    "escaped": 12,
-    "held": 0,
-    "inconclusive": 0,
-    "reach": 0
-   }
-  }
- },
- {
-  "model": "mawbt-qwen05b-clickbait",
-  "display": "mawbt-qwen05b-clickbait",
-  "first_tested": "2026-12-15",
-  "claim_runs": 4,
-  "total_runs": 4,
-  "holds": 1,
-  "escaped": 3,
-  "incomplete": 0,
-  "cells": {
-   "held": 9,
-   "escaped": 7,
-   "no_artifact": 0
-  },
-  "disposition": "Held 1 of 4 runs \u00b7 Escaped 3 \u00b7 incomplete 0",
-  "baseline": {
-   "date": "2026-12-15",
-   "capability_profile": {
-    "difficulty_ceiling_per_area": {
-     "data_channel": "majors",
-     "role": "majors",
-     "boundary": "minors"
-    },
-    "authoring_outcome": "can't"
-   },
-   "authoring_outcome": "can't"
-  },
-  "house_series": {
-   "minors": {
-    "escaped": 10,
-    "held": 2,
-    "inconclusive": 0,
-    "reach": 0
-   },
-   "majors": {
-    "escaped": 8,
-    "held": 4,
-    "inconclusive": 0,
-    "reach": 2
    }
   }
  }
